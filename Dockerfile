@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:26.13.1-trixie-slim
+FROM node:26.14.0-trixie-slim
 WORKDIR /app
 
 RUN npm install -g corepack && corepack enable
